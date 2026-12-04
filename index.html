@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="市民の記憶が管理される近未来の東京。映画 SILENT GRID の作品紹介。">
+  <title>SILENT GRID｜映画公式サイト</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<header class="site-header">
+  <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">SG</span><span><strong>SILENT GRID</strong><small>OFFICIAL TERMINAL</small></span></a>
+  <nav aria-label="ページ内メニュー">
+    <a href="#trailer">TRAILER<small>予告</small></a>
+    <a href="#story">MEMORY LOG<small>物語</small></a>
+    <a href="#files">CONFIDENTIAL<small>機密ファイル</small></a>
+    <a href="#cast">SUBJECT DATA<small>人物</small></a>
+    <a href="#theater">ACCESS RECORD<small>上映情報</small></a>
+  </nav>
+  <a class="button primary header-ticket" href="#theater">劇場チケット <span aria-hidden="true">→</span></a>
+</header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <picture><source media="(max-width: 640px)" srcset="images/hero-mobile.webp"><img src="images/hero-desktop.webp" alt="" fetchpriority="high"></picture>
+    <div class="hero-meta"><span>GRID TERMINAL / 001</span><span>TOKYO / 35.6762° N</span></div>
+    <div class="hero-content">
+      <p class="eyebrow">GRID PICTURES PRESENTS / 2025</p>
+      <h1 id="title">SILENT<br>GRID</h1>
+      <p class="release"><strong>2.15</strong><small>全国ロードショー<br>ROADSHOW</small></p>
+      <p class="tagline">あなたの記憶は、<br>誰かに書き換えられていないか。</p>
+      <div class="hero-actions">
+        <a class="trailer-link" href="#trailer"><span class="play-icon" aria-hidden="true">▶</span><span>予告を再生<small>PLAY TRAILER</small></span></a>
+        <a class="button primary" href="#theater">劇場チケット <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="trailer">
+    <h2 class="section-heading"><small>01</small><strong>TRAILER</strong><span>予告映像</span></h2>
+    <div class="trailer-preview">
+      <img src="images/trailer.webp" alt="青い照明の廊下を進む3人" loading="lazy">
+      <button class="play-button" type="button" data-dialog="trailer-dialog" aria-label="予告映像の公開状況を確認"><span aria-hidden="true">▶</span><small>PLAY</small></button>
+    </div>
+  </section>
+  <section class="section" id="story">
+    <h2 class="section-heading"><small>02</small><strong>MEMORY LOG</strong><span>世界観・ストーリー</span></h2>
+    <div class="story-layout">
+      <div class="story-copy">
+        <p class="eyebrow">MEMORY LOG / 2049.02.12</p>
+        <h3>記憶は、<br>国家の所有物になった。</h3>
+        <p>2049年、東京。都市の全域を覆う監視網〈グリッド〉は、人々の行動だけでなく記憶までも記録・管理していた。</p>
+        <p>記憶データ解析官のハルトは、ある朝、自分の記憶ログから「3日間」が消えていることに気づく。存在しない時間、記録にない出会い。真実へ近づくほど、彼の知る東京は静かに姿を変えていく。</p>
+        <dl class="story-stats"><div><dt>LOCATION</dt><dd>TOKYO</dd></div><div><dt>YEAR</dt><dd>2049</dd></div><div><dt>LOST DATA</dt><dd>72 HRS</dd></div></dl>
+      </div>
+      <img src="images/story.webp" alt="政府施設の窓から見下ろした雨上がりの東京" loading="lazy">
+    </div>
+  </section>
+  <section class="section dark" id="files">
+    <h2 class="section-heading"><small>03</small><strong>CONFIDENTIAL</strong><span>機密ファイル</span></h2>
+    <p class="section-intro">グリッドシステムに関する機密資料。閲覧権限に応じて情報を開示します。</p>
+    <div class="file-grid">
+      <article class="file"><div class="file-id"><b>LV.1</b><small>FILE / 001</small></div><img src="images/network.webp" alt="都市の接続点が中央の拠点に集まる図" loading="lazy"><div class="file-copy"><p class="eyebrow">ACCESS LEVEL 1</p><h3>都市監視網</h3><p>首都圏の全端末を接続し、行動履歴を収集する公共インフラ。</p><button class="file-open" data-dialog="network-dialog" aria-label="都市監視網の資料を開く">OPEN FILE <span aria-hidden="true">→</span></button></div></article>
+      <article class="file"><div class="file-id"><b>LV.2</b><small>FILE / 002</small></div><img src="images/memory.webp" alt="記憶ログの欠落と補正後の波形" loading="lazy"><div class="file-copy"><p class="eyebrow">ACCESS LEVEL 2</p><h3>記憶補正プロトコル</h3><p>市民の記憶ログに生じた「不整合」を自動的に修復する機密技術。</p><button class="file-open" data-dialog="memory-dialog" aria-label="記憶補正プロトコルの資料を開く">OPEN FILE <span aria-hidden="true">→</span></button></div></article>
+      <article class="file"><div class="file-id"><b>LV.3</b><small>FILE / 003</small></div><img src="images/grid.webp" alt="中央の記録が消去された格子" loading="lazy"><div class="file-copy"><p class="eyebrow">ACCESS LEVEL 3</p><h3>SILENT GRID</h3><p>存在自体が抹消された最上位計画。アクセス権限は現在凍結中。</p><button class="file-open" data-dialog="grid-dialog" aria-label="SILENT GRIDの資料を開く">OPEN FILE <span aria-hidden="true">→</span></button></div></article>
+    </div>
+  </section>
+  <section class="section" id="cast">
+    <h2 class="section-heading"><small>04</small><strong>SUBJECT DATA</strong><span>キャラクター</span></h2>
+    <div class="cast-grid">
+      <article class="cast"><img src="images/haruto.webp" alt="ハルト・アイカワ" loading="lazy"><div><p class="eyebrow">SUBJECT 01</p><h3>ハルト・アイカワ</h3><p class="role">記憶データ解析官</p><p>自らの記憶ログに刻まれた、存在しない72時間を追う。</p></div></article>
+      <article class="cast"><img src="images/ren.webp" alt="レン・クロキ" loading="lazy"><div><p class="eyebrow">SUBJECT 02</p><h3>レン・クロキ</h3><p class="role">ハッカー</p><p>都市の死角からグリッドへ侵入し、消された記録を暴く。</p></div></article>
+      <article class="cast"><img src="images/rina.webp" alt="リナ・ナナセ" loading="lazy"><div><p class="eyebrow">SUBJECT 03</p><h3>リナ・ナナセ</h3><p class="role">研究者</p><p>記憶補正技術の起源を知る、計画の最重要人物。</p></div></article>
+    </div>
+  </section>
+  <section class="section" id="production">
+    <h2 class="section-heading"><small>05</small><strong>PRODUCTION DATA</strong><span>スタッフ・制作情報</span></h2>
+    <div class="production-layout">
+      <article class="production-note"><img src="images/making.webp" alt="近未来東京の制作に使われた都市の3Dモデル" loading="lazy"><div><p class="eyebrow">PRODUCTION NOTE / LOG 05</p><h3>制作ノート</h3><p>近未来の東京と記憶監視システムを形づくる、制作過程の記録を公開予定です。</p><strong>詳細は情報確定後に掲載</strong></div></article>
+      <div class="production-links">
+        <button data-dialog="making-dialog"><small>MAKING</small>メイキング映像<small>制作現場・VFX舞台裏</small></button>
+        <button data-dialog="music-dialog"><small>MUSIC</small>音楽<small>劇伴・主題歌情報</small></button>
+        <button data-dialog="event-dialog"><small>EVENT</small>関連イベント<small>舞台挨拶・特別上映</small></button>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="theater">
+    <h2 class="section-heading"><small>06</small><strong>ACCESS RECORD</strong><span>上映情報</span></h2>
+    <div class="theater-panel"><div><p class="eyebrow">THEATER ACCESS / NOW SEARCHING</p><h3>劇場で、真実を目撃せよ。</h3><p>上映館・上映スケジュール</p></div>
+      <dl class="info"><div><dt>AREA</dt><dd>情報確定後に掲載</dd></div><div><dt>SCHEDULE</dt><dd>情報確定後に掲載</dd></div><div><dt>EXTERNAL URL</dt><dd>情報確定後に掲載</dd></div></dl>
+      <button class="button primary" data-dialog="theater-dialog">今すぐ席を確保する <span aria-hidden="true">→</span></button>
+    </div>
+  </section>
+  <section class="section" id="streaming">
+    <h2 class="section-heading"><small>07</small><strong>REMOTE ACCESS</strong><span>配信情報</span></h2>
+    <div class="streaming-panel"><img src="images/hero-desktop.webp" alt="街灯と監視カメラのある夜の高架道路" loading="lazy"><div class="streaming-copy"><p class="eyebrow">WATCH FROM ANYWHERE</p><h3>あなたの端末から<br>グリッドへ接続。</h3>
+      <dl class="info"><div><dt>配信開始日</dt><dd>情報確定後に掲載</dd></div><div><dt>配信先</dt><dd>情報確定後に掲載</dd></div><div><dt>外部URL</dt><dd>情報確定後に掲載</dd></div></dl>
+      <button class="button outline" data-dialog="stream-dialog">配信で観る <span aria-hidden="true">→</span></button></div>
+    </div>
+  </section>
+  <section class="section" id="share">
+    <h2 class="section-heading"><small>08</small><strong>PUBLIC LOG</strong><span>SNSシェア・考察</span></h2>
+    <div class="share-layout">
+      <figure class="dark"><figcaption class="eyebrow">QUOTE / 001</figcaption><blockquote>「消されたのは、記憶か。<br>それとも、真実か。」</blockquote><small>#SILENTGRID　#サイレントグリッド考察</small></figure>
+      <div class="share-panel"><h3>あなたの考察を共有する</h3><div class="share-actions"><a id="share-x" class="button dark" href="https://x.com/intent/tweet" target="_blank" rel="noopener noreferrer">Xでシェア</a><button id="copy-link" class="button outline">リンクをコピー</button></div><p id="share-status" role="status"></p></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer dark"><div><a href="#top">SILENT GRID</a><small>OFFICIAL FILM TERMINAL</small><small>CAST / STAFF / PRODUCTION CREDITS<br>情報確定後に掲載</small></div><p>© 2025 SILENT GRID FILM PARTNERS. ALL RIGHTS RESERVED.</p></footer>
+<dialog id="info-dialog" aria-labelledby="dialog-title">
+  <form method="dialog"><button class="close" aria-label="閉じる">×</button></form>
+  <h2 id="dialog-title"></h2>
+  <img id="dialog-image" alt="" hidden>
+  <p id="dialog-copy"></p>
+</dialog>
+</body>
+</html>
